@@ -1,0 +1,39 @@
+name: Update profile stats
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/profile-stats.yml"]
+
+permissions:
+  contents: write # only to commit the regenerated SVG files
+
+concurrency:
+  group: profile-stats
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -r scripts/requirements.txt
+      - name: Build stats
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/build_stats.py
+      - name: Commit if something changed
+        run: |
+          git add assets/stats
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(stats): refresh profile stats"
+          git pull --rebase
+          git push
