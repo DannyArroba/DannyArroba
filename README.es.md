@@ -45,13 +45,11 @@ Busco **trabajo remoto y proyectos freelance** con equipos de cualquier parte de
 
 
 <p align="center">
-<a href="https://github.com/DannyArroba/gestion-servicio-tecnico"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/servicio-tecnico-es-light.svg"><img src="assets/projects/servicio-tecnico-es-dark.svg" alt="Servicio Técnico: reparaciones, ventas, inventario y caja para locales de celulares. React, Node.js, Express, SQLite." width="418"></picture></a>
-<a href="https://github.com/DannyArroba/CheckIA"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/checkia-es-light.svg"><img src="assets/projects/checkia-es-dark.svg" alt="CheckIA: puntaje de riesgo explicable para siniestros de seguros. FastAPI, React, scikit-learn, Ollama." width="418"></picture></a>
 <a href="https://meraecuador.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/mera-ecuador-es-light.svg"><img src="assets/projects/mera-ecuador-es-dark.svg" alt="Mera Ecuador: sitio de turismo del cantón Mera. WordPress, Elementor." width="418"></picture></a>
 <a href="https://dannyarroba.github.io/portafolio-dannyarroba/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/portfolio-es-light.svg"><img src="assets/projects/portfolio-es-dark.svg" alt="Portafolio: sitio personal. HTML, CSS, JavaScript." width="418"></picture></a>
 </p>
 
-Asistencia Facial se hizo junto a [Fernando Bravo](https://github.com/fernando-bravox), y CheckIA con [Cristianc72004](https://github.com/Cristianc72004). El [código del portafolio](https://github.com/DannyArroba/portafolio-dannyarroba) también es público.
+Asistencia Facial se hizo junto a [Fernando Bravo](https://github.com/fernando-bravox). El [código del portafolio](https://github.com/DannyArroba/portafolio-dannyarroba) también es público.
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-dark.svg" alt="" width="846"></picture></p>
 

@@ -45,13 +45,11 @@ I'm looking for **remote roles and freelance projects** with teams anywhere in t
 
 
 <p align="center">
-<a href="https://github.com/DannyArroba/gestion-servicio-tecnico"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/servicio-tecnico-en-light.svg"><img src="assets/projects/servicio-tecnico-en-dark.svg" alt="Repair Shop Manager: repairs, sales, inventory and cash register for phone repair shops. React, Node.js, Express, SQLite." width="418"></picture></a>
-<a href="https://github.com/DannyArroba/CheckIA"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/checkia-en-light.svg"><img src="assets/projects/checkia-en-dark.svg" alt="CheckIA: explainable risk scoring for insurance claims. FastAPI, React, scikit-learn, Ollama." width="418"></picture></a>
 <a href="https://meraecuador.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/mera-ecuador-en-light.svg"><img src="assets/projects/mera-ecuador-en-dark.svg" alt="Mera Ecuador: tourism website for the canton of Mera. WordPress, Elementor." width="418"></picture></a>
 <a href="https://dannyarroba.github.io/portafolio-dannyarroba/"><picture><source media="(prefers-color-scheme: light)" srcset="assets/projects/portfolio-en-light.svg"><img src="assets/projects/portfolio-en-dark.svg" alt="Portfolio: personal website. HTML, CSS, JavaScript." width="418"></picture></a>
 </p>
 
-Asistencia Facial was built with [Fernando Bravo](https://github.com/fernando-bravox), and CheckIA with [Cristianc72004](https://github.com/Cristianc72004). The portfolio's [source code](https://github.com/DannyArroba/portafolio-dannyarroba) is public too.
+Asistencia Facial was built with [Fernando Bravo](https://github.com/fernando-bravox). The portfolio's [source code](https://github.com/DannyArroba/portafolio-dannyarroba) is public too.
 
 <p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg"><img src="assets/divider-dark.svg" alt="" width="846"></picture></p>
 

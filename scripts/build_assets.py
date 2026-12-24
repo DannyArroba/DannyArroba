@@ -183,20 +183,6 @@ def art_body(d):
           f'<circle cx="276" cy="82" r="5" fill="{c["violet"]}"/>')
 
 
-def art_repair(d):
-    c = d.c
-    d.add(f'<rect x="8" y="4" width="50" height="86" rx="10" fill="{c["bg"]}" stroke="{c["blue"]}" stroke-width="2"/><path d="M27 12h12" stroke="{c["muted"]}" stroke-width="2" stroke-linecap="round"/>'
-          f'<path d="m24 48 7 8 13-17" fill="none" stroke="{c["violet"]}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>')
-
-
-def art_score(d):
-    c = d.c
-    L = math.pi * 34
-    d.add(f'<path d="M0 62a34 34 0 0 1 68 0" fill="none" stroke="{c["border"]}" stroke-width="8" stroke-linecap="round"/>'
-          f'<path d="M0 62a34 34 0 0 1 68 0" fill="none" stroke="url(#bv)" stroke-width="8" stroke-linecap="round" stroke-dasharray="{L*.68:.0f} 200"/>'
-          f'<path d="M34 62 50 42" stroke="{c["text"]}" stroke-width="3" stroke-linecap="round"/><circle cx="34" cy="62" r="4.5" fill="{c["text"]}"/><path d="M10 80h48M20 90h28" stroke="{c["muted"]}" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/>')
-
-
 def art_mera(d):
     c = d.c
     d.add(f'<circle cx="52" cy="20" r="9" fill="{c["violet"]}" opacity=".8"/><path d="M-6 66 18 28 32 48 44 34 72 66Z" fill="{c["blue"]}" fill-opacity=".14" stroke="{c["blue"]}" stroke-width="2" stroke-linejoin="round"/>'
@@ -223,12 +209,6 @@ FEATURED = {
         es=("Visualización 3D · Aplicación web", "Panel para coaches con perfiles de clientes, agenda, historial de medidas y un visor corporal 3D para elegir la zona a medir.", "Permite seguir las medidas por zona y mostrar el progreso en el tiempo.")),
 }
 COMPACT = {
-    "servicio-tecnico": dict(art=art_repair, name="Repair Shop Manager", name_es="Servicio Técnico", tech=["React", "Node.js", "Express", "SQLite"],
-        en=("Business system", "Repairs, point of sale, inventory, cash register and live alerts for phone repair shops.", "Follows a device from intake to delivery."),
-        es=("Sistema de gestión", "Reparaciones, ventas, inventario, caja y alertas en vivo para locales de celulares.", "Sigue cada equipo desde que entra hasta la entrega.")),
-    "checkia": dict(art=art_score, name="CheckIA", tech=["FastAPI", "React", "scikit-learn", "Ollama"],
-        en=("AI prototype · Team project", "Explainable risk scores for insurance claims, with document OCR and a local AI agent.", "Helps analysts decide which claims to review first."),
-        es=("Prototipo de IA · En equipo", "Puntaje de riesgo explicable para siniestros de seguros, con OCR y un agente de IA local.", "Ayuda al analista a priorizar qué casos revisar.")),
     "mera-ecuador": dict(art=art_mera, name="Mera Ecuador", tech=["WordPress", "Elementor"],
         en=("Tourism website", "Presents six places to visit in Mera, a canton in Pastaza, Ecuador.", "Gives local destinations an online presence."),
         es=("Sitio web de turismo", "Presenta seis lugares para visitar en el cantón Mera, en Pastaza, Ecuador.", "Da presencia en línea a los destinos locales.")),
